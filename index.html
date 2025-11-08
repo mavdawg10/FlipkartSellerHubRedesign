@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Flipkart Seller – Prototype</title>
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Simple scrollbar hide for smooth feel */
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-white text-zinc-900">
+  <!-- TOP NAV -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <!-- Minimal Flipkart-like logo -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 24" class="h-6 w-auto">
+          <rect x="0" y="0" width="60" height="24" rx="4" fill="#2874F0"></rect>
+          <text x="9" y="16" font-size="12" font-family="Arial, sans-serif" fill="#fff">Flipkart</text>
+        </svg>
+        <span class="text-sm font-semibold text-zinc-800">Seller Hub</span>
+      </div>
+      <nav class="flex items-center gap-6 text-sm">
+        <a href="#hero" class="hover:text-blue-700">Sell on Flipkart</a>
+        <a href="#learn-more" class="hover:text-blue-700">Learn More</a>
+        <a href="https://www.flipkart.com/shopsy" target="_blank" class="hover:text-blue-700">Shopsy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 pb-24">
+    <!-- HERO -->
+    <section id="hero" class="relative my-10 rounded-3xl bg-gradient-to-br from-blue-600 to-indigo-600 p-8 text-white shadow-lg">
+      <div class="grid gap-6 md:grid-cols-2">
+        <div>
+          <h1 class="text-3xl md:text-4xl font-bold">Start selling on Flipkart</h1>
+          <p class="mt-2 text-white/90">Join millions of sellers, reach 45 Cr+ customers</p>
+          <div class="mt-6 flex gap-3">
+            <a href="#" class="inline-flex items-center gap-2 bg-yellow-400 text-zinc-900 hover:bg-yellow-300 rounded-md px-5 py-3 font-semibold">Start Selling
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#calculator" class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 rounded-md px-5 py-3 font-semibold">How Much Can I Earn?</a>
+          </div>
+        </div>
+        <div class="grid gap-4 sm:grid-cols-2">
+          <div class="flex flex-col items-start rounded-xl bg-white/10 p-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="mb-2 h-6 w-6 text-yellow-300" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 1v22"/><path d="M7 6h10v5H7z"/><path d="M7 13h10v5H7z"/></svg>
+            <p class="text-sm">7-day secure & regular payments</p>
+          </div>
+          <div class="flex flex-col items-start rounded-xl bg-white/10 p-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="mb-2 h-6 w-6 text-yellow-300" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 12h18"/><path d="M12 3v18"/></svg>
+            <p class="text-sm">Low cost of doing business</p>
+          </div>
+          <div class="flex flex-col items-start rounded-xl bg-white/10 p-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="mb-2 h-6 w-6 text-yellow-300" viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"/><path d="M8 15h8M9 9h6"/></svg>
+            <p class="text-sm">One click seller support</p>
+          </div>
+          <div class="flex flex-col items-start rounded-xl bg-white/10 p-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="mb-2 h-6 w-6 text-yellow-300" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 2h12l2 7H4z"/><path d="M6 9v11h12V9"/></svg>
+            <p class="text-sm">Access to Big Billion Days & more</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS MAP -->
+    <section class="mb-12">
+      <h2 class="mb-6 text-xl font-bold text-blue-700">4 Simple Steps to Sell</h2>
+      <div class="grid gap-6 md:grid-cols-4">
+        <!-- Step 1 -->
+        <div class="p-5 border rounded-xl">
+          <div class="mb-3 flex justify-center rounded-full bg-blue-50 p-3 text-blue-600">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 12c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5z"/><path d="M4 22v-2a4 4 0 014-4h8a4 4 0 014 4v2"/></svg>
+          </div>
+          <h4 class="font-semibold text-center">Sign Up</h4>
+          <p class="mt-1 text-sm text-zinc-600 text-center">Upload GSTIN, PAN, Bank details</p>
+          <div class="mt-2 border-t pt-2 space-y-1 text-sm">
+            <div class="flex items-center gap-2"><span>✓</span>Personal Details</div>
+            <div class="flex items-center gap-2"><span>✓</span>GSTIN</div>
+            <div class="flex items-center gap-2"><span>✓</span>PAN</div>
+          </div>
+          <div class="mt-2 text-center">
+            <a href="#" class="text-blue-600 text-sm">Create Account</a>
+          </div>
+        </div>
+        <!-- Step 2 -->
+        <div class="p-5 border rounded-xl">
+          <div class="mb-3 flex justify-center rounded-full bg-blue-50 p-3 text-blue-600">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 16V8a2 2 0 00-2-2h-2V4H7v2H5a2 2 0 00-2 2v8"/></svg>
+          </div>
+          <h4 class="font-semibold text-center">List Products</h4>
+          <p class="mt-1 text-sm text-zinc-600 text-center">Match existing or create new</p>
+          <div class="mt-3 text-center">
+            <a href="#" class="text-blue-600 text-sm inline-flex items-center gap-1">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              How to List?
+            </a>
+          </div>
+        </div>
+        <!-- Step 3 -->
+        <div class="p-5 border rounded-xl">
+          <div class="mb-3 flex justify-center rounded-full bg-blue-50 p-3 text-blue-600">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 13h15l3-8H6z"/><path d="M6 22a1 1 0 110-2 1 1 0 010 2zm12 0a1 1 0 110-2 1 1 0 010 2z"/></svg>
+          </div>
+          <h4 class="font-semibold text-center">Ship & Store</h4>
+          <p class="mt-1 text-sm text-zinc-600 text-center">Choose fulfilment model</p>
+          <div class="grid grid-cols-2 gap-2 mt-2">
+            <div class="border rounded-md p-2 text-xs text-center" title="Flipkart stores, packs & ships for you">FBF</div>
+            <div class="border rounded-md p-2 text-xs text-center" title="You store goods, Flipkart delivers">NFBF</div>
+          </div>
+        </div>
+        <!-- Step 4 -->
+        <div class="p-5 border rounded-xl">
+          <div class="mb-3 flex justify-center rounded-full bg-blue-50 p-3 text-blue-600">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 1v22"/><path d="M5 6h14"/></svg>
+          </div>
+          <h4 class="font-semibold text-center">Get Paid & Grow</h4>
+          <p class="mt-1 text-sm text-zinc-600 text-center">Secure payouts + growth services</p>
+          <div class="mt-2 text-center">
+            <a href="#suite" class="text-blue-600 text-sm">Explore Seller Suite</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTION / CALCULATOR -->
+    <section id="calculator" class="mb-16">
+      <h2 class="mb-2 text-xl font-bold text-blue-700">Find Out Your Earnings</h2>
+      <p class="mb-6 text-sm text-zinc-600 flex items-center gap-2">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-blue-600" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+        Sellers like you make ~30% margins. Want to know yours?
+      </p>
+
+      <div class="grid gap-6 md:grid-cols-[1.1fr_.9fr]">
+        <div class="space-y-4 border rounded-2xl p-4">
+          <div class="text-sm font-medium">Existing Product</div>
+          <input id="sku" placeholder="Paste Flipkart link or SKU" class="border rounded p-2 w-full"/>
+          <div class="text-sm font-medium mt-4">New Product</div>
+          <div class="grid grid-cols-3 gap-3">
+            <input id="mrp" placeholder="MRP" type="number" class="border rounded p-2"/>
+            <input id="price" placeholder="Selling Price" type="number" class="border rounded p-2"/>
+            <input id="cost" placeholder="Your Cost" type="number" class="border rounded p-2"/>
+            <input id="l" placeholder="Length (cm)" type="number" class="border rounded p-2"/>
+            <input id="b" placeholder="Breadth (cm)" type="number" class="border rounded p-2"/>
+            <input id="h" placeholder="Height (cm)" type="number" class="border rounded p-2"/>
+            <input id="w" placeholder="Weight (g)" type="number" class="border rounded p-2"/>
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <select id="location" class="border rounded p-2">
+              <option>Delhi</option><option>Mumbai</option>
+            </select>
+            <select id="fulfil" class="border rounded p-2">
+              <option value="FBF">FBF – Flipkart stores & ships</option>
+              <option value="NFBF">NFBF – You store, Flipkart delivers</option>
+            </select>
+          </div>
+          <button id="estimate" class="w-full bg-blue-600 hover:bg-blue-700 text-white rounded-md py-2 font-semibold">Estimate</button>
+        </div>
+
+        <!-- Results -->
+        <div id="results" class="hidden rounded-2xl p-6 space-y-4 border">
+          <h3 class="font-semibold">Your Estimate</h3>
+          <div class="rounded-lg border p-4 bg-zinc-50 text-sm space-y-1" id="invoice"></div>
+          <div class="space-y-2">
+            <div class="text-xs text-zinc-600">Fee Breakdown</div>
+            <div id="bars" class="space-y-2"></div>
+          </div>
+          <div class="grid grid-cols-2 gap-3 mt-3" id="kpis">
+            <!-- KPIs injected here -->
+          </div>
+          <button class="mt-2 w-full border rounded-md py-2">View Similar Case Study</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELLER SUITE (collapsibles) -->
+    <section id="suite" class="mb-16">
+      <h2 class="mb-6 text-xl font-bold text-blue-700">The Flipkart Suite of Services</h2>
+      <div class="grid gap-6 md:grid-cols-2">
+        <!-- Seller App & Dashboard Tools -->
+        <div>
+          <button class="w-full p-4 border rounded-xl flex items-center justify-between" onclick="toggle('appBox')">
+            <span class="font-medium">Seller App & Dashboard Tools</span>
+            <svg id="appBoxIcon" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div id="appBox" class="hidden mt-2 rounded-xl border bg-zinc-50 p-4 text-sm">
+            <ul class="list-disc list-inside space-y-1 text-zinc-700">
+              <li>Price Recommendation Tool</li>
+              <li>Selection Insights</li>
+              <li>Inventory Health</li>
+            </ul>
+          </div>
+        </div>
+        <!-- Growth & Value Services -->
+        <div>
+          <button class="w-full p-4 border rounded-xl flex items-center justify-between" onclick="toggle('gvsBox')">
+            <span class="font-medium">Growth & Value Services</span>
+            <svg id="gvsBoxIcon" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div id="gvsBox" class="hidden mt-2 rounded-xl border bg-zinc-50 p-4 text-sm">
+            <ul class="list-disc list-inside space-y-1 text-zinc-700">
+              <li>FAssured</li>
+              <li>Flipkart Value Services</li>
+              <li>Flipkart Ignite Program</li>
+              <li>Flipkart Shopping Festivals</li>
+              <li>Flipkart Partner Services</li>
+              <li>Advertise with Us</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESOURCES -->
+    <section id="learn-more" class="mb-16">
+      <h2 class="mb-4 text-xl font-bold text-blue-700">Resources for You</h2>
+      <div class="grid gap-4 md:grid-cols-3 lg:grid-cols-5">
+        <div class="p-6 text-center border rounded-xl hover:shadow-sm cursor-pointer">
+          <div class="text-base font-semibold mb-1">Join our Newsletter</div>
+          <div class="text-sm text-zinc-600">Weekly tips & platform updates.</div>
+          <div class="mt-3"><button class="w-full border rounded-md py-2">Subscribe</button></div>
+        </div>
+        <div class="p-6 text-center border rounded-xl hover:shadow-sm cursor-pointer">
+          <div class="text-base font-semibold mb-1">See Featured Stories</div>
+          <div class="text-sm text-zinc-600">Category-tailored case studies.</div>
+          <div class="mt-3"><button class="w-full border rounded-md py-2">Browse</button></div>
+        </div>
+        <div class="p-6 text-center border rounded-xl hover:shadow-sm cursor-pointer">
+          <div class="text-base font-semibold mb-1">Download Free Resources</div>
+          <div class="text-sm text-zinc-600">Guides, checklists & templates.</div>
+          <div class="mt-3"><button class="w-full border rounded-md py-2">Download</button></div>
+        </div>
+        <div class="p-6 text-center border rounded-xl hover:shadow-sm cursor-pointer">
+          <div class="text-base font-semibold mb-1">Watch Seller Webinars</div>
+          <div class="text-sm text-zinc-600">Expert talks & live Q&A.</div>
+          <div class="mt-3"><button class="w-full border rounded-md py-2">Watch</button></div>
+        </div>
+        <div class="p-6 text-center border rounded-xl hover:shadow-sm cursor-pointer">
+          <div class="text-base font-semibold mb-1">Flipkart Policy Guide</div>
+          <div class="text-sm text-zinc-600">Rules & compliance references.</div>
+          <div class="mt-3"><button class="w-full border rounded-md py-2">Read</button></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SUPPORT -->
+    <section class="mb-16">
+      <div class="rounded-2xl bg-blue-50 p-6 flex items-center justify-between">
+        <h3 class="font-bold text-blue-700">Still have more questions?</h3>
+        <div class="flex gap-4">
+          <button class="border rounded-md px-4 py-2 bg-blue-600 text-white">Contact Support</button>
+          <button class="border rounded-md px-4 py-2">Chatbot</button>
+          <button class="border rounded-md px-4 py-2">Mobile App</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    function toggle(id) {
+      const el = document.getElementById(id);
+      const icon = document.getElementById(id + 'Icon');
+      if (!el) return;
+      el.classList.toggle('hidden');
+      if (icon) icon.classList.toggle('rotate-180');
+    }
+
+    // Simple calculator logic to mirror the prototype feel
+    document.getElementById('estimate').addEventListener('click', function() {
+      const price = parseFloat(document.getElementById('price').value) || 799;
+      const cost  = parseFloat(document.getElementById('cost').value)  || 600;
+      const fulfil = document.getElementById('fulfil').value;
+      const commissionRate = 0.12; // placeholder
+      const commission = Math.round(price * commissionRate);
+      const shipping   = fulfil === 'FBF' ? 25 : 35;
+      const fixedFee   = 61; // Bronze default
+      const totalFees  = commission + shipping + fixedFee;
+      const net        = price - cost - totalFees;
+      const marginPct  = Math.round((net / price) * 100);
+
+      // Show panel
+      document.getElementById('results').classList.remove('hidden');
+
+      // Invoice
+      const inv = document.getElementById('invoice');
+      inv.innerHTML = ''
+        + row('Fixed Fee', fixedFee)
+        + row('Commission', commission)
+        + row('Shipping', shipping)
+        + '<hr class=\"my-2\">'
+        + `<div class=\"flex justify-between font-semibold text-blue-700\"><span>Total Flipkart Fees</span><span>₹${totalFees}</span></div>`
+        + `<div class=\"flex justify-between font-bold text-green-700 mt-2\"><span>Net per Unit</span><span>₹${net}</span></div>`
+        + `<div class=\"text-xs text-zinc-600 mt-1\">Margin: ${marginPct}% (excl. GST)</div>`;
+
+      // Bars
+      const bars = document.getElementById('bars');
+      bars.innerHTML = '';
+      [['Fixed', fixedFee], ['Commission', commission], ['Shipping', shipping]].forEach(([label,val]) => {
+        const pct = Math.min(100, (val / Math.max(1,totalFees)) * 100);
+        const div = document.createElement('div');
+        div.className = 'flex items-center gap-3';
+        div.innerHTML = `<div class=\"w-24 text-xs text-zinc-700\">${label}</div>
+          <div class=\"flex-1 h-2 bg-zinc-200 rounded\">
+            <div class=\"h-2 bg-blue-600 rounded\" style=\"width:${pct}%\"></div>
+          </div>
+          <div class=\"w-12 text-right text-xs\">₹${val}</div>`;
+        bars.appendChild(div);
+      });
+
+      // KPIs
+      const kpis = document.getElementById('kpis');
+      kpis.innerHTML = `
+        <div class=\"rounded-lg border bg-white p-3\">
+          <div class=\"text-xs text-zinc-600\">YoY Growth</div>
+          <div class=\"text-lg font-semibold text-blue-700\">+18%</div>
+        </div>
+        <div class=\"rounded-lg border bg-white p-3\">
+          <div class=\"text-xs text-zinc-600\">Avg. Units Sold / day</div>
+          <div class=\"text-lg font-semibold text-blue-700\">1,240</div>
+        </div>`;
+    });
+
+    function row(label, val) {
+      return `<div class=\"flex justify-between text-sm\"><span>${label}</span><span>₹${val}</span></div>`;
+    }
+  </script>
+</body>
+</html>
